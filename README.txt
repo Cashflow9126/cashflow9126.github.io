@@ -14,8 +14,12 @@ Sections
   Implementation (from $950), Support Retainer (from $200/mo).
 - Savings Calculator: estimates time and payroll value tied up in
   repetitive work at 25% / 40% / 60% automation levels. Estimates only.
-- Book a Call: builds a pre-filled email to nscott@weown.net.
-  No data is stored on the site. Swap in a scheduler link later if desired.
+- Book a Call: booking button opens Cal.com (https://cal.com/cashflow9126).
+  The form builds a pre-filled email to nscott@weown.net. No data is
+  stored on the site.
+- SEO files: sitemap.xml, robots.txt, og-image.png, apple-touch-icon.png,
+  favicon.svg, plus Open Graph/Twitter meta and ProfessionalService
+  JSON-LD structured data in index.html.
 
 Preview
 - Open index.html in a modern browser.
