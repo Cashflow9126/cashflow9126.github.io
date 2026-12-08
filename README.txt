@@ -14,7 +14,7 @@ Sections
   Implementation (from $950), Support Retainer (from $200/mo).
 - Savings Calculator: estimates time and payroll value tied up in
   repetitive work at 25% / 40% / 60% automation levels. Estimates only.
-- Book a Call: builds a pre-filled email to info@scott-installations.com.
+- Book a Call: builds a pre-filled email to nscott@weown.net.
   No data is stored on the site. Swap in a scheduler link later if desired.
 
 Preview
